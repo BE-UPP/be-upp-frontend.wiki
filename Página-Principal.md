@@ -8,5 +8,5 @@ Lista de Membros:
 * Davi Menezes
 * Eduardo Fiedler
 * Luciano Leão
-* Marcos Siolim Martins
+* Marcos Siolin Martins
 * Willian Hiroshi Takihi
