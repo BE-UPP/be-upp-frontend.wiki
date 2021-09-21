@@ -7,6 +7,6 @@ Lista de Membros:
 * Daniel Lawand
 * Davi Menezes
 * Eduardo Fiedler
-* Marcos Siolim Martins
 * Luciano Leão
+* Marcos Siolim Martins
 * Willian Hiroshi Takihi
