@@ -1,7 +1,6 @@
 Aqui contém links importantes sobre o projeto BE-UPP:
-* [Cronograma](https://docs.google.com/spreadsheets/d/1jWOWGwwzk8m3ww5d6bqZjRoeVy3O_G9tpp3a03DLIzM/edit#gid=0)
-* [Kanban (Trello)](https://trello.com/b/K6qcndBM/be-upp-tarefas-gerais)
 * [Miro](https://miro.com/app/board/o9J_lvS0x-M=/)
+* [Notion](https://beupp.notion.site/BE-UPP-Projeto-Dashboard-6d3e87fc90c84a82b68d900b652541be)
 
 Lista de Membros:
 * Bruno Mazetti Saito
