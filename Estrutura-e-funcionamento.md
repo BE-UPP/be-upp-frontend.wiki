@@ -4,10 +4,10 @@ No sistema, existem dois agentes principais: o paciente e o doutor/profissional.
 
 1. Caso o doutor não tenha cadastro no portal do profissional, ele primeiro faz o registro para ter acesso.
 2. Tendo um cadastro no portal do profissional. O doutor realiza o _login_ com suas credenciais.
-<figure>
-    <img src="https://drive.google.com/uc?export=view&id=1Y83qxWtwV0XdKbQZ3nIGNTXfTiai8Xc_ " alt="Login do Profissional" width="600"/>
-    <img src="https://drive.google.com/uc?export=view&id=1WgSKYT3jDKgJw-iepzaKO3rc9bNPLW2y " alt="Login do Profissional" width="600"/>
-</figure>
+    <figure>
+        <img src="https://drive.google.com/uc?export=view&id=1Y83qxWtwV0XdKbQZ3nIGNTXfTiai8Xc_ " alt="Login do Profissional" width="600"/>
+        <img src="https://drive.google.com/uc?export=view&id=1WgSKYT3jDKgJw-iepzaKO3rc9bNPLW2y " alt="Login do Profissional" width="600"/>
+    </figure>
 
 3. No portal do profissional. O doutor pode:
 
