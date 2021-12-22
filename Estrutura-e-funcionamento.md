@@ -8,6 +8,7 @@ No sistema, existem dois agentes principais: o paciente e o doutor/profissional.
     <img src="https://drive.google.com/uc?export=view&id=1Y83qxWtwV0XdKbQZ3nIGNTXfTiai8Xc_ " alt="Login do Profissional" width="600"/>
     <img src="https://drive.google.com/uc?export=view&id=1WgSKYT3jDKgJw-iepzaKO3rc9bNPLW2y " alt="Login do Profissional" width="600"/>
 </figure>
+
 3. No portal do profissional. O doutor pode:
 
    - Cadastrar um novo paciente no sistema.
