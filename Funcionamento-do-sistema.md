@@ -1,5 +1,3 @@
-# Funcionamento do Sistema
-
 No sistema, existem dois agentes principais: o paciente e o doutor/profissional. O projeto foi estruturado para atender as seguintes etapas:
 
 1. Caso o doutor não tenha cadastro no portal do profissional, ele primeiro faz o registro para ter acesso.
