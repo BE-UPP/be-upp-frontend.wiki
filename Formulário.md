@@ -14,6 +14,9 @@ O serviço para geração do formulário foi pensado para ser de forma dinâmica
         "<questionId>": {
           "questionLabel": "<MANDATORY-questionText>",
           "type": "<MANDATORY-type>",
+          "requirements":{ // para questões condicionais
+              ...
+          }
           ...
         },
         ...
@@ -104,6 +107,7 @@ Os únicos campos obrigatórios são os que estão marcados como obrigatórios, 
 ### Checkbox
 
 Os únicos campos obrigatórios são os que estão marcados como obrigatórios, o resto é opcional.
+Além disso, `Checkbox` possui a opção de configuração de `contraints` específicas como mostrado abaixo.
 
 ```json
 "<questionId>": {
@@ -114,6 +118,10 @@ Os únicos campos obrigatórios são os que estão marcados como obrigatórios, 
         <id-2>: "<option-2>",
         ...
         <id-n>: "<option-n>",
+    }.
+    "constraints": {
+      "minSelect": "<min-number>"    // somente para checkbox
+      "maxSelect": "<max-number>"    // somente para checkbox
     }
     "variables": [
         "<name-variable-option-1>", 
@@ -212,7 +220,7 @@ Os únicos campos obrigatórios são os que estão marcados como obrigatórios, 
 O tipo `Text` é o único que possui o campo **answerType** usado para realizar algum tipo de validação dentre as opções disponíveis.
 
 ```json
-<questionId> : {
+"<questionId>" : {
   "questionText": "<question-text>", // OBRIGATÓRIO
   "type": "table" // OBRIGATÓRIO
   "row": { // OBRIGATÓRIO
@@ -269,3 +277,38 @@ O tipo `Text` é o único que possui o campo **answerType** usado para realizar 
 
 <img src="https://drive.google.com/uc?export=view&id=1ZDBRfO5X0DJzvBEgvtWg3XgP1ikA0tL5" alt="Table"/>
 
+
+## Questões condicionais
+
+Algumas questões podem aparecer somente dependendo da resposta de alguma outra questão e essa feature é implementada a partir 
+do atributo `requirements` citado no início.
+
+Para exemplo, consideraremos duas perguntas: "Você assiste filmes?" (Select); "Quais?" (Text). A segunda pergunta poderia
+aparecer somente no caso da primeira resposta ser "Sim". Nesse caso, as configurações das questões poderiam ser:
+
+```json
+    "watchMovies": {
+        "questionLabel": "Você assiste filmes?",
+        "type": "select",
+        "options": {
+          "1": "Sim",
+          "2": "Não"
+        },
+        "variables": [
+          "watchMoviesID",
+          "watchMoviesLabel"
+        ]
+    },
+    "whichMovies": {
+        "questionLabel": "Quais?",
+        "type": "text",
+        "requirements": {
+          "watchMovies": {
+            "1": "Sim"
+          }
+        },
+        "variables": [
+          "moviesList"
+        ]
+    }
+```
