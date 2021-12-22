@@ -29,7 +29,3 @@ No sistema, existem dois agentes principais: o paciente e o doutor/profissional.
 4. Marcado uma consulta com um paciente, um _link_ é gerado para que o paciente possa ter acesso ao formulário pré-consulta (FPC).
 5. O paciente acessa o _link_ gerado e preenche o formulário.
 6. Preenchido o formulário, o doutor terá acesso a esses dados no portal do profissional por meio de um relatório.
-
-# Estrutura do código
-
-O primeiro componente renderizado pelo projeto é 
