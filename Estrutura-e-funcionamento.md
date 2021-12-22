@@ -13,15 +13,15 @@ No sistema, existem dois agentes principais: o paciente e o doutor/profissional.
 
    - Cadastrar um novo paciente no sistema.
         <figure>
-            <img src="https://drive.google.com/uc?export=view&id=18bBeOAlwwui_vP2NuOtFwRA_WCNL1_Bt" alt="Cadastrar Paciente" height="500"/>
+            <img src="https://drive.google.com/uc?export=view&id=18bBeOAlwwui_vP2NuOtFwRA_WCNL1_Bt" alt="Cadastrar Paciente"/>
         </figure>
    - Marcar uma nova consulta com um paciente registrado no sistema.
         <figure>
-            <img src="https://drive.google.com/uc?export=view&id=13SQITGPFNeUEm0R63xk-KVxVfEQ-ypqE" alt="Registrar Consulta" height="500"/>
+            <img src="https://drive.google.com/uc?export=view&id=13SQITGPFNeUEm0R63xk-KVxVfEQ-ypqE" alt="Registrar Consulta"/>
         </figure>
    - Visualizar as suas consultas marcadas.
         <figure>
-            <img src="https://drive.google.com/uc?export=view&id=13exqb3yZIApz3vgoz4ErCp8FQsDSJx72" alt="Lista de Consultas" height="500"/>
+            <img src="https://drive.google.com/uc?export=view&id=13exqb3yZIApz3vgoz4ErCp8FQsDSJx72" alt="Lista de Consultas"/>
         </figure>
    - Visualizar relatórios resultantes das consultas.
         <figure>
